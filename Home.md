@@ -9,12 +9,12 @@ Welcome to the DSP577project wiki!
 This repository follows Agile methodology to iteratively refine our data analysis, code, and final deliverables. This wiki serves as documentation for the project's objectives, methodology, implementation, and updates.  
 
 ### **Pages:**  
-- [[Project Overview](https://chatgpt.com/c/67ac4203-4640-8010-9499-ad8b06546fb2#project-overview)](#project-overview)  
-- [[Data Processing & Analysis](https://chatgpt.com/c/67ac4203-4640-8010-9499-ad8b06546fb2#data-processing--analysis)](#data-processing--analysis)  
-- [[Model Development](https://chatgpt.com/c/67ac4203-4640-8010-9499-ad8b06546fb2#model-development)](#model-development)  
-- [[Visualization & Insights](https://chatgpt.com/c/67ac4203-4640-8010-9499-ad8b06546fb2#visualization--insights)](#visualization--insights)  
-- [[Final Deliverables](https://chatgpt.com/c/67ac4203-4640-8010-9499-ad8b06546fb2#final-deliverables)](#final-deliverables)  
-- [[Changelog](https://chatgpt.com/c/67ac4203-4640-8010-9499-ad8b06546fb2#changelog)](#changelog)  
+- [[Project Overview]()](#project-overview)  
+- [[Data Processing & Analysis]()](#data-processing--analysis)  
+- [[Model Development]()](#model-development)  
+- [[Visualization & Insights]()](#visualization--insights)  
+- [[Final Deliverables]()](#final-deliverables)  
+- [[Changelog]()](#changelog)  
 
 ---
 
@@ -82,4 +82,4 @@ This project aims to [briefly describe your goal, e.g., classify pneumonia cases
 
 ---
 
-This wiki is to keep  **team, TA, and professor** informed while making the project easy to navigate.
+This wiki is to keep  **team, TA, and professor** informed while making the project easy to navigate. The wiki is still in development and we will add the appropriate links to the pages before the end of Week 7. So look out for updates!
