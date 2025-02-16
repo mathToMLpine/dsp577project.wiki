@@ -25,7 +25,7 @@ This repository follows Agile methodology to iteratively refine our data analysi
 This project focuses on FFN and SVM models performance on detecting Pneumonia. We implemented data preprocessing, model development, and visualization iteratively, following Agile principles.
 
 ### **Key Components**  
-- Code (contained in 3 notebooks)  
+- Code (contained in 2 notebooks)  
 - Project Proposal  
 - Project Presentation  
 - Changelog  
@@ -34,8 +34,8 @@ This project focuses on FFN and SVM models performance on detecting Pneumonia. W
 
 ## **Code Notebooks**  
 The following notebooks are included:
-1. **[Notebook 1 Name]** – [Was done in Jupyter with the models and some metrics]
-2. **[Notebook 2 Name]** – [Was done in Google Colab with metrics and visualizations]
+1. **Models without PCA** – [Was done in Jupyter with the models and some metrics]
+2. **Colab-Notebook with Visuals** – [Was done in Google Colab with metrics and visualizations]
 
 
 Each notebook demonstrates the implementation of various steps in the data analysis, model development, and evaluation process.
