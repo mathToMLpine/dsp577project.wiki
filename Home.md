@@ -16,7 +16,7 @@ This repository follows Agile methodology to iteratively refine our data analysi
 - [Colab-Notebook with Visuals](https://github.com/mathToMLpine/dsp577project/blob/main/Mary_Leo_Sedat_DSSP577_Project_with_PCA_tSNE_with_NN.ipynb) 
 - [Project Proposal](https://github.com/sedattouray/dsp577project/blob/main/Project_Proposal_Klimasewiski_Pineheiro_Touray_Updated.docx)  
 - [Project Presentation](https://uri.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0f397c25-7b59-45fa-b36b-b286010c9560)  
-- [Changelog](https://github.com/mathToMLpine/dsp577project/releases/tag/v1.0.0)  
+- [Changelog](https://github.com/mathToMLpine/dsp577project/releases)  
 
 ---
 
