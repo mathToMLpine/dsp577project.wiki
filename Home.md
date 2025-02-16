@@ -8,69 +8,56 @@ Welcome to the DSP577project wiki!
 
 This repository follows Agile methodology to iteratively refine our data analysis, code, and final deliverables. This wiki serves as documentation for the project's objectives, methodology, implementation, and updates.  
 
+---
+
 ### **Pages:**  
-- [[Project Overview]()](#project-overview)  
-- [[Data Processing & Analysis]()](#data-processing--analysis)  
-- [[Model Development]()](#model-development)  
-- [[Visualization & Insights]()](#visualization--insights)  
-- [[Final Deliverables]()](#final-deliverables)  
-- [[Changelog]()](#changelog)  
+- [Project Overview](https://github.com/mathToMLpine/dsp577project/blob/main/README.md)  
+- [Models without PCA](https://github.com/mathToMLpine/dsp577project/blob/main/DSSP577_Project_with_PCA_tSNE_with_NN.ipynb)  
+- [Colab-Notebook with Visuals](https://github.com/mathToMLpine/dsp577project/blob/main/Mary_Leo_Sedat_DSSP577_Project_with_PCA_tSNE_with_NN.ipynb) 
+- [Project Proposal](https://github.com/sedattouray/dsp577project/blob/main/Project_Proposal_Klimasewiski_Pineheiro_Touray_Updated.docx)  
+- [Project Presentation](#project-presentation)  
+- [Changelog](https://github.com/mathToMLpine/dsp577project/releases/tag/v1.0.0)  
 
 ---
 
 ## **Project Overview**  
 ### **Objective**  
-This project aims to [briefly describe your goal, e.g., classify pneumonia cases using medical imaging, detect anomalies in financial transactions, etc.].  
+This project focuses on FFN and SVM models performance on detecting Pneumonia. We implemented data preprocessing, model development, and visualization iteratively, following Agile principles.
 
 ### **Key Components**  
-- Data preprocessing and cleaning  
-- Model training and evaluation  
-- Visualization and interpretation of results  
-- Report documentation and final presentation  
+- Code (contained in 3 notebooks)  
+- Project Proposal  
+- Project Presentation  
+- Changelog  
 
 ---
 
-## **Data Processing & Analysis**  
-- Description of dataset (source, structure, size)  
-- Preprocessing steps (normalization, augmentation, handling missing data)  
-- Feature selection and engineering  
+## **Code Notebooks**  
+The following notebooks are included:
+1. **[Notebook 1 Name]** – [Was done in Jupyter with the models and some metrics]
+2. **[Notebook 2 Name]** – [Was done in Google Colab with metrics and visualizations]
+
+
+Each notebook demonstrates the implementation of various steps in the data analysis, model development, and evaluation process.
 
 ---
 
-## **Model Development**  
-- Overview of models used (e.g., FFNN, SVM)  
-- Training strategies and hyperparameter tuning  
-- Performance evaluation metrics  
+## **Project Proposal**  
+The project proposal outlines the problem statement, objectives, methodology, and expected outcomes of the project. It includes key research questions, data requirements, and the proposed solution.
 
 ---
 
-## **Visualization & Insights**  
-- Key plots and graphs used for interpretation  
-- ROC, Precision-Recall curves, and other performance metrics  
-- Decision-making based on visual results  
-
----
-
-## **Final Deliverables**  
-### **1. Code & Documentation**  
-- Finalized and optimized codebase available in the repository  
-- README file with setup and usage instructions  
-
-### **2. Report**  
-- A detailed report summarizing the analysis, methodology, and findings  
-
-### **3. Final Presentation**  
-- A structured slide deck summarizing key insights, challenges, and results  
+## **Project Presentation**  
+The project presentation provides a summary of the findings, methodology, and results. It serves as a visual and concise way to communicate the project to a broader audience.
 
 ---
 
 ## **Changelog**  
 ### **Latest Release: Agile Update – Visuals, Code, Report Refinements & Final Presentation**  
 **Key Updates:**  
-- Enhanced data visualizations  
-- Optimized and cleaned code  
-- Finalized report with refinements  
-- Final presentation added  
+- Refined data visualizations  
+- Cleaned and optimized code  
+- Finalized project report and presentation  
 
 ---
 
