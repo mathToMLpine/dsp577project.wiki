@@ -34,8 +34,8 @@ This project focuses on FFN and SVM models performance on detecting Pneumonia. W
 
 ## **Code Notebooks**  
 The following notebooks are included:
-1. **Models without PCA** – [Was done in Jupyter with the models and some metrics]
-2. **Colab-Notebook with Visuals** – [Was done in Google Colab with metrics and visualizations]
+1. **Models without PCA** – Was done in Jupyter with the models and some metrics
+2. **Colab-Notebook with Visuals** – Was done in Google Colab with metrics and visualizations
 
 
 Each notebook demonstrates the implementation of various steps in the data analysis, model development, and evaluation process.
