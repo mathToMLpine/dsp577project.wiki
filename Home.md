@@ -17,6 +17,7 @@ This repository follows Agile methodology to iteratively refine our data analysi
 - [Project Proposal](https://github.com/sedattouray/dsp577project/blob/main/Project_Proposal_Klimasewiski_Pineheiro_Touray_Updated.docx)  
 - [Project Presentation](https://uri.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0f397c25-7b59-45fa-b36b-b286010c9560)  
 - [Changelog](https://github.com/mathToMLpine/dsp577project/releases)  
+- [Final Report](https://github.com/mathToMLpine/dsp577project/blob/main/Final_Project%20_Report_M.Klimasewiski%20_L.Pinheiro_S.Touray.docx.pdf)
 
 ---
 
@@ -50,6 +51,9 @@ The project proposal outlines the problem statement, objectives, methodology, an
 ## **Project Presentation**  
 The project presentation provides a summary of the findings, methodology, and results. It serves as a visual and concise way to communicate the project to a broader audience.
 
+---
+## **Final Report** 
+The Final project report provides a summary of the findings, methodology, results and further discussions.
 ---
 
 ## **Changelog**  
